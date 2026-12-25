@@ -1,0 +1,1 @@
+"""KadalTrade backend package."""
